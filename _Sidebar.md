@@ -5,7 +5,7 @@
 
 # Giovanni Kornet
 
-* [API for listing companies](https://github.com/damianveltkamp/ptoject-tech-team/wiki/API-for-listing-companies)
+* [API for listing companies](https://github.com/damianveltkamp/project-tech-team/wiki/API-for-listing-companies)
 
 
 # Bo Heins
