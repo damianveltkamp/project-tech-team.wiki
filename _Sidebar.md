@@ -1,24 +1,24 @@
 # Damian Veltkamp
 
-* [Alles](https://github.com/EdizYegenoglu/ProjectTech/wiki/Alles)
+* [Alles](https://github.com/damianveltkamp/project-tech-team/wiki/Alles)
 
 
 # Giovanni Kornet
 
-* [API for listing companies](https://github.com/EdizYegenoglu/ProjectTech/wiki/API-for-listing-companies)
+* [API for listing companies](https://github.com/damianveltkamp/ptoject-tech-team/wiki/API-for-listing-companies)
 
 
 # Bo Heins
 
-* [design](https://github.com/EdizYegenoglu/ProjectTech/wiki/design)
-* [rate limiter](https://github.com/EdizYegenoglu/ProjectTech/wiki/rate-limiter)
+* [design](https://github.com/damianveltkamp/project-tech-team/wiki/design)
+* [rate limiter](https://github.com/damianveltkamp/project-tech-team/wiki/rate-limiter)
 
 
 # Daniel Kip
 
-* [socket.io](https://github.com/EdizYegenoglu/ProjectTech/wiki/socket)
+* [socket.io](https://github.com/damianveltkamp/project-tech-team/wiki/socket)
 
 
 # Ediz Yegenoglu
 
-* [passport](https://github.com/EdizYegenoglu/ProjectTech/wiki/passport)
+* [passport](https://github.com/damianveltkamp/project-tech-team/wiki/passport)
