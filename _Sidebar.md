@@ -10,15 +10,15 @@
 
 # Bo Heins
 
-* [design](https://github.com/damianveltkamp/project-tech-team/wiki/design)
-* [rate limiter](https://github.com/damianveltkamp/project-tech-team/wiki/rate-limiter)
+* [Design](https://github.com/damianveltkamp/project-tech-team/wiki/design)
+* [Rate limiter](https://github.com/damianveltkamp/project-tech-team/wiki/rate-limiter)
 
 
 # Daniel Kip
 
-* [socket.io](https://github.com/damianveltkamp/project-tech-team/wiki/socket)
+* [Socket.io](https://github.com/damianveltkamp/project-tech-team/wiki/socket)
 
 
 # Ediz Yegenoglu
 
-* [passport](https://github.com/damianveltkamp/project-tech-team/wiki/passport)
+* [Passport](https://github.com/damianveltkamp/project-tech-team/wiki/passport)
