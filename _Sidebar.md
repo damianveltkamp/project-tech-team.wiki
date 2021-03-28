@@ -7,9 +7,9 @@
 [:open_file_folder: Job Stories]()
 
 # Design
-[:framed_picture: Wireframes](https://github.com/damianveltkamp/project-tech-team/wiki/Wireframe)
-
 [:art: Design](https://github.com/damianveltkamp/project-tech-team/wiki/Design)
+
+[:framed_picture: Wireframes](https://github.com/damianveltkamp/project-tech-team/wiki/Wireframe)
 
 # Technologie
 [:globe_with_meridians: Database]()
