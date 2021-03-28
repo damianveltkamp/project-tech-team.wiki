@@ -1,4 +1,4 @@
-# Wireframe
+# Schermen
 ## Home pagina
 <a href="https://ibb.co/dgsMkSc"><img src="https://i.ibb.co/nCqmQT0/Schermafbeelding-2021-03-28-om-18-49-43.png" alt="Schermafbeelding-2021-03-28-om-18-49-43" border="0"></a>
 ## Registratie pagina
