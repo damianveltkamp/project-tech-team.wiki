@@ -43,7 +43,11 @@ export const rateLimit = (req, res, next) => {
 ```
 En om er dan ook voor te zorgen dat de gebruiker het formulier niet meer kan versturen, zal de verstuur knop van de pagina afgehaald worden. Door middel van ... Zodat het voor de gebruiker echt niet mogelijk wordt om de knop te vinden, want dat element bestaat dan niet meer op de pagina.
 
+Als de gebruiker nog het formulier kan versturen:
+
 <a href="https://ibb.co/kgSszK1"><img src="https://i.ibb.co/1fmtBZ6/Schermafbeelding-2021-03-28-om-22-16-26.png" alt="Schermafbeelding-2021-03-28-om-22-16-26" border="0"></a>
+
+Als de gebruiker over het limiet heen is en het formulier niet meer kan versturen:
 <a href="https://ibb.co/kqFfQjk"><img src="https://i.ibb.co/gtCpzNH/Schermafbeelding-2021-03-28-om-22-16-47.png" alt="Schermafbeelding-2021-03-28-om-22-16-47" border="0"></a>
 
 
