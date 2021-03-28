@@ -11,46 +11,36 @@
 
 [:art: Design]()
 
+# Technologie
+[:globe_with_meridians: Database]()
+
+[:page_facing_up: Templating]()
+
+[:package: NPM packages]()
+
 # Features
-**Damian Veltkamp**
 
-[:lock: Login]()
+[:lock: Login (Damian Veltkamp)]()
 
-**Giovanni Kornet**
 
-[:key: Login]()
+[:key: Login (Giovanni Kornet)]()
 
-**Bo Heins**
+[:bust_in_silhouette: Profiel aanmaken (Bo Heins)]()
 
-[:bust_in_silhouette: Profiel aanmaken]()
+[:link: Matchen (Daniel Kip)]()
 
-**Daniel Kip**
-
-[:link: Matchen]()
-
-**Ediz Yegenoglu**
-
-[:mag_right: zoekfunctie]()
+[:mag_right: zoekfunctie (Ediz Yegenoglu)]()
 
 # Topics
-**Damian Veltkamp**
 
-[:muscle: Alles](https://github.com/damianveltkamp/project-tech-team/wiki/Alles)
+[:muscle: Alles (Damian Veltkamp)](https://github.com/damianveltkamp/project-tech-team/wiki/Alles)
 
-**Giovanni Kornet**
+[:clipboard: API for listing companies (Giovanni Kornet)](https://github.com/damianveltkamp/project-tech-team/wiki/API-for-listing-companies)
 
-[:clipboard: API for listing companies](https://github.com/damianveltkamp/project-tech-team/wiki/API-for-listing-companies)
+[:hourglass_flowing_sand: Rate limiter (Bo Heins)](https://github.com/damianveltkamp/project-tech-team/wiki/rate-limiter)
 
-**Bo Heins**
+[:bomb: Bad words (Bo Heins)]()
 
-[:hourglass_flowing_sand: Rate limiter](https://github.com/damianveltkamp/project-tech-team/wiki/rate-limiter)
+[:speech_balloon: Socket.io (Daniel Kip) ](https://github.com/damianveltkamp/project-tech-team/wiki/socket)
 
-[:bomb: Bad words]()
-
-**Daniel Kip**
-
-[:speech_balloon: Socket.io](https://github.com/damianveltkamp/project-tech-team/wiki/socket)
-
-**Ediz Yegenoglu**
-
-[:airplane: Passport](https://github.com/damianveltkamp/project-tech-team/wiki/passport)
+[:airplane: Passport (Ediz Yegenoglu)](https://github.com/damianveltkamp/project-tech-team/wiki/passport)
