@@ -12,7 +12,7 @@
 [:framed_picture: Wireframes](https://github.com/damianveltkamp/project-tech-team/wiki/Wireframe)
 
 # Technologie
-[:globe_with_meridians: Database]()
+[:globe_with_meridians: Database](https://github.com/damianveltkamp/project-tech-team/wiki/Database)
 
 [:page_facing_up: Templating]()
 
