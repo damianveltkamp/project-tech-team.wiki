@@ -39,7 +39,7 @@
 
 [:hourglass_flowing_sand: Rate limiter (Bo Heins)](https://github.com/damianveltkamp/project-tech-team/wiki/rate-limiter)
 
-[:bomb: Bad words (Bo Heins)]()
+[:bomb: Bad words (Bo Heins)](https://github.com/damianveltkamp/project-tech-team/wiki/Bad-words)
 
 [:speech_balloon: Socket.io (Daniel Kip) ](https://github.com/damianveltkamp/project-tech-team/wiki/socket)
 
