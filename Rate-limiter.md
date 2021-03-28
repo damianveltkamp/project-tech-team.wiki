@@ -1,6 +1,6 @@
 ## Inhoud
-* [Rate limiting](https://github.com/damianveltkamp/project-tech-team/wiki/rate-limiter#Rate limiting)
-* [NPM package](https://github.com/damianveltkamp/project-tech-team/wiki/rate-limiter#NPM package)
+* [Rate limiting](https://github.com/damianveltkamp/project-tech-team/wiki/rate-limiter#Rate-limiting)
+* [NPM package](https://github.com/damianveltkamp/project-tech-team/wiki/rate-limiter#NPM-package)
 * [Toepassing](https://github.com/damianveltkamp/project-tech-team/wiki/rate-limiter#Toepassing)
 * [Bronnen](https://github.com/damianveltkamp/project-tech-team/wiki/rate-limiter#Bronnen)
 
