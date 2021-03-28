@@ -1,5 +1,5 @@
 # Matching application
-[:chart_with_upwards_trend: Over MA Stocks]()
+[:chart_with_upwards_trend: Over MA Stocks](https://github.com/damianveltkamp/project-tech-team/wiki/Over-MA-Stock)
 
 # Afspraken en taken
 [:computer: Coderings richtlijnen]()
