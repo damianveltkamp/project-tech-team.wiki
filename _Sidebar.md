@@ -14,7 +14,7 @@
 # Technologie
 [:globe_with_meridians: Database](https://github.com/damianveltkamp/project-tech-team/wiki/Database)
 
-[:page_facing_up: Templating]()
+[:page_facing_up: Templating](https://github.com/damianveltkamp/project-tech-team/wiki/Templating)
 
 [:package: NPM packages]()
 
