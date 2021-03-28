@@ -1,1 +1,1 @@
-Wiki Blok Tech | MA Stock | Damian Veltkamp, Giovanni Kornet, Daniel Kip, Ediz Yegenoglu & Bo Heins | Tech_2 |
+Wiki Blok Tech | MA Stock | Damian Veltkamp, Giovanni Kornet, Daniel Kip, Ediz Yegenoglu & Bo Heins | 
