@@ -13,3 +13,5 @@ Dit is misschien wel het belangrijkste om er voor te zorgen dat samenwerken in e
 * Nunjucks
 * camelCase
 * ES6
+* Eslint
+* Prettier
