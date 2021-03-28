@@ -4,7 +4,7 @@
 # Afspraken en taken
 [:computer: Coderings richtlijnen](https://github.com/damianveltkamp/project-tech-team/wiki/Coderings-richtlijnen)
 
-[:open_file_folder: Job Stories]()
+[:open_file_folder: Job Stories](https://github.com/damianveltkamp/project-tech-team/wiki/Job-stories)
 
 # Design
 [:art: Design](https://github.com/damianveltkamp/project-tech-team/wiki/Design)
