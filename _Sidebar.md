@@ -7,7 +7,7 @@
 [:open_file_folder: Job Stories]()
 
 # Design
-[:framed_picture: Wireframes]()
+[:framed_picture: Wireframes](https://github.com/damianveltkamp/project-tech-team/wiki/Wireframe)
 
 [:art: Design]()
 
