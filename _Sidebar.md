@@ -9,7 +9,7 @@
 # Design
 [:framed_picture: Wireframes](https://github.com/damianveltkamp/project-tech-team/wiki/Wireframe)
 
-[:art: Design]()
+[:art: Design](https://github.com/damianveltkamp/project-tech-team/wiki/Design)
 
 # Technologie
 [:globe_with_meridians: Database]()
