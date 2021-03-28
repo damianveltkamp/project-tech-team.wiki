@@ -29,7 +29,7 @@
 
 [:link: Matchen (Daniel Kip)]()
 
-[:mag_right: zoekfunctie (Ediz Yegenoglu)]()
+[:mag_right: zoekfunctie (Ediz Yegenoglu)](https://github.com/damianveltkamp/project-tech-team/wiki/zoekfunctie)
 
 # Topics
 
