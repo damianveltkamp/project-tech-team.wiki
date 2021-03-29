@@ -24,12 +24,18 @@ Ik had namelijk ook nog de npm pakket 'Express Rate Limit'. Maar hierbij kan je 
 * Overzichtelijk
 
 ### Gebruik
-Met Limiter gebruik je twee klassen, RateLimiter en TokenBucket.
+Met Limiter gebruik je twee klassen, RateLimiter en TokenBucket. TokenBucket is voor snelheidsbeperking met een configureerbare burst-snelheid en druppelsnelheid. RateLimiter zit bovenop de tokenBucket en voegt een beperking toe aan het maximale aantal tokens dat per interval kan worden verwijderd om te voldoen aan algemene API-beperkingen.
 
-**TokenBucket** 
+### Installatie
+
+```
+npm install limiter
+```
 
 ### Toepassing
 Met de limiter heb ik het voor mekaar gekregen om de rate limiter toe te passen op de login en de registratie formulieren met de onderstaande code. Als de gebruiker nu meer dan 20 keer het formulier verstuurd zal de gebruiker nog steeds op de zelfde pagina blijven en een bericht krijgen dat de gebruiker het formulier niet meer kan versturen.
+
+Met ```const limiter = new RateLimiter.RateLimiter(20, 20000);``` maken we een rate limiter aan. De ```limiter.tokensThisInterval``` hoevaak het formulier binnen de gegeven interval is verstuurd. Als dit groter of gelijk is aan TokenBucket, wordt er een error element aangemaakt die dan gevuld wordt met een string.
 
 ```js
 import RateLimiter from 'limiter';
@@ -37,7 +43,6 @@ import RateLimiter from 'limiter';
 // een limiter aan gemaakt waarbij je maximaal 20 keer het formulier mag versturen binnen 20 seconden
 const limiter = new RateLimiter.RateLimiter(20, 20000);
 
-// met de volgende code kan je ervoor zorgen dat je bijhoud hoeveel keer je het formulier al hebt ingevuld, door af te tellen vanaf 20. Bij elke keer dat je het formulier verstuurd, wordt er 1 afgetrokken van het aantal keer dat je nog mag versturen.
 export const rateLimit = (req, res, next) => {
   limiter.removeTokens(1, () => {
     if (limiter.tokensThisInterval >= limiter.tokenBucket.bucketSize) {
@@ -51,13 +56,20 @@ export const rateLimit = (req, res, next) => {
   });
 };
 ```
-En om er dan ook voor te zorgen dat de gebruiker het formulier niet meer kan versturen, zal de verstuur knop van de pagina afgehaald worden. Door middel van ... Zodat het voor de gebruiker echt niet mogelijk wordt om de knop te vinden, want dat element bestaat dan niet meer op de pagina.
+En om er dan ook voor te zorgen dat de gebruiker het formulier niet meer kan versturen, zal de verstuur knop van de pagina afgehaald worden. Door middel van de if tags om de button in het html formulier. Zodat het voor de gebruiker echt niet mogelijk wordt om de knop te vinden, als de error afgaat. Want dat element bestaat dan niet meer op de pagina.
+
+```njk
+{% if not errors.limit %}
+  <button class="c-button">Login</button>
+{% endif %}
+``` 
 
 Als de gebruiker nog het formulier kan versturen:
 
 <a href="https://ibb.co/kgSszK1"><img src="https://i.ibb.co/1fmtBZ6/Schermafbeelding-2021-03-28-om-22-16-26.png" alt="Schermafbeelding-2021-03-28-om-22-16-26" border="0"></a>
 
 Als de gebruiker over het limiet heen is en het formulier niet meer kan versturen:
+
 <a href="https://ibb.co/kqFfQjk"><img src="https://i.ibb.co/gtCpzNH/Schermafbeelding-2021-03-28-om-22-16-47.png" alt="Schermafbeelding-2021-03-28-om-22-16-47" border="0"></a>
 
 
