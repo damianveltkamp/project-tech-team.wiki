@@ -18,6 +18,16 @@ Ik had namelijk ook nog de npm pakket 'Express Rate Limit'. Maar hierbij kan je 
 
 <a href="https://ibb.co/BTvJHqP"><img src="https://i.ibb.co/GCGDfcJ/Schermafbeelding-2021-03-28-om-21-35-35.png" alt="Schermafbeelding-2021-03-28-om-21-35-35" border="0"></a>
 
+### Voordelen
+* Aanvullende parameters
+* Response customisatie
+* Overzichtelijk
+
+### Gebruik
+Met Limiter gebruik je twee klassen, RateLimiter en TokenBucket.
+
+**TokenBucket** 
+
 ### Toepassing
 Met de limiter heb ik het voor mekaar gekregen om de rate limiter toe te passen op de login en de registratie formulieren met de onderstaande code. Als de gebruiker nu meer dan 20 keer het formulier verstuurd zal de gebruiker nog steeds op de zelfde pagina blijven en een bericht krijgen dat de gebruiker het formulier niet meer kan versturen.
 
