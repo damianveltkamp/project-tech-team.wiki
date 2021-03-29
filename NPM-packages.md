@@ -23,7 +23,7 @@ Connect-redis zorgt ervoor dat Redis een de sessie kan opslaan.
 https://www.npmjs.com/package/connect-redis
 
 ### cors
-DEZE MOET NOG*************************************
+CORS zorgt dat je recources kan delen tussen verschillende domeinen.
 
 https://www.npmjs.com/package/cors
 
@@ -60,15 +60,31 @@ https://www.npmjs.com/package/limiter
 ### module-alias
 Module Alias zorgt dat we eigen paden kunnen maken in NodeJS, dit maakt het overzichtelijker en is minder werk om te schrijven.
 
+https://www.npmjs.com/package/module-alias
 
 ### mongodb
+De connectie tussen onze web app en de database.
+
+https://www.npmjs.com/package/mongodb
+
 ### mongoose
 Mongoose is een Object Data Modeling (ODM) voor MongoDB en Node.js. Het beheert relaties tussen gegevens, biedt schemavalidatie en wordt gebruikt om objecten in code en de weergave van die objecten in MongoDB gescheiden te houden.
 
 https://www.npmjs.com/package/mongoose
 ### node-fetch
+Een module die zorgt dat we ``window.fetch`` in node.js kunnen gebruiken.
+
+https://www.npmjs.com/package/node-fetch
+
 ### nodemailer
+Verstuurt emails vanuit Node.js
+
+https://www.npmjs.com/package/nodemailer
+
 ### nunjucks
+Templating engine voor JavaScript
+
+https://www.npmjs.com/package/nunjucks
 
 ### passport
 Passport is een authentication middleware die het mogelijk maakt voor gebruikers via een derde partij in te loggen.
@@ -77,6 +93,10 @@ Passport is een authentication middleware die het mogelijk maakt voor gebruikers
 Een passport strategy om met GitHub in te loggen doormiddel van OAuth 2.0 API.
 
 ### redis
+Een remote dictionary server waarin je data kan opslaan en meer.
+
+https://www.npmjs.com/package/redis
+
 ### socket.io
 
 
