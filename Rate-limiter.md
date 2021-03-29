@@ -1,6 +1,9 @@
 ## Inhoud
 * [Rate limiting](https://github.com/damianveltkamp/project-tech-team/wiki/rate-limiter#Rate-limiting)
 * [NPM package](https://github.com/damianveltkamp/project-tech-team/wiki/rate-limiter#NPM-package)
+* [Voordelen](https://github.com/damianveltkamp/project-tech-team/wiki/rate-limiter#Voordelen)
+* [Gebruik](https://github.com/damianveltkamp/project-tech-team/wiki/rate-limiter#Gebruik)
+* [Installatie](https://github.com/damianveltkamp/project-tech-team/wiki/rate-limiter#Installatie)
 * [Toepassing](https://github.com/damianveltkamp/project-tech-team/wiki/rate-limiter#Toepassing)
 * [Bronnen](https://github.com/damianveltkamp/project-tech-team/wiki/rate-limiter#Bronnen)
 
