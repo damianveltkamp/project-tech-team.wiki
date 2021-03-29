@@ -16,7 +16,7 @@
 
 [:page_facing_up: Templating](https://github.com/damianveltkamp/project-tech-team/wiki/Templating)
 
-[:package: NPM packages]()
+[:package: NPM packages](https://github.com/damianveltkamp/project-tech-team/wiki/NPM-packages)
 
 # Features
 
