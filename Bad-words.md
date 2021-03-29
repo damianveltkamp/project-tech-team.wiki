@@ -13,7 +13,20 @@ Omdat onze applicatie zakelijk is, willen we dan ook alleen serieuze gebruikers.
 Uiteindelijk heb ik gekozen voor het NPM pakket 'bad-words'. Dit is naar mijn mening het enige pakketje dat een duidelijke documentatie had en gebruikt kon worden voor onze applicatie. De meeste npm pakketjes die ik tegen kwam waren bedoelt voor discord of was bedoelt voor een andere taal en niet beschikbaar in het engels. Dit maakte het me heel moeilijk om een goed NPM pakketje te vinden. Met 'bad-words' kan je de scheldwoorden vervangen door ***.
 
 ### Toepassing
+In het formulier op de onboarding pagina hebben we een input veld staan voor de naam. Deze kunnen we later aanroepen in de account.controller.js door de ```name="name"``` die we meegeven.
+```html
+<input class="form__input" name="name" type="text" placeholder="Your full name" required>
+```
 
+In de account.controller.js importen we het npm pakketje en in de functie voor de onboarding pagina maken we een scheldwoorden filter aan. Deze filter wordt daarna toegepast op het input veld met de naam "name".
+```js
+import BadWordsFilter from 'bad-words';
+
+export async function postOnboardingFlow(req, res, next) {
+  const filter = new BadWordsFilter({ list: ['kut', 'tering'] });
+  req.body.name = filter.clean(req.body.name);
+}
+```
 ### Bronnen
 https://www.npmjs.com/package/bad-words
 
