@@ -2,7 +2,7 @@
 [:chart_with_upwards_trend: Over MA Stocks](https://github.com/damianveltkamp/project-tech-team/wiki/Over-MA-Stock)
 
 # Afspraken en taken
-[📁  Project structuur](https://github.com/damianveltkamp/project-tech-team/wiki/Project-structuur)
+[:file_folder: Project structuur](https://github.com/damianveltkamp/project-tech-team/wiki/Project-structuur)
 
 [:computer: Coderings richtlijnen](https://github.com/damianveltkamp/project-tech-team/wiki/Coderings-richtlijnen)
 
