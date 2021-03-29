@@ -34,5 +34,6 @@ export async function postOnboardingFlow(req, res, next) {
 }
 ```
 ### Bronnen
-https://www.npmjs.com/package/bad-words
+Price, M. (2020, 10). bad words. Opgehaald van npmjs: https://www.npmjs.com/package/bad-words
+
 
