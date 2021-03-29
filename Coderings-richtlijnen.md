@@ -5,7 +5,7 @@ Dit is misschien wel het belangrijkste om er voor te zorgen dat samenwerken in e
 * Alle pagina's implementeren een standaard opmaak die opgebouwd is uit verschillende componenten door ```{% extends layout %}```
 * Semantische HTML
 * Div's alleen voor styling
-* Class __
+* Class namen schrijven in BEM (Block. Element. Modifier)
 
 ## CSS
 * We maken gebruik van de Sass versie SCSS (Met het gebruik van SCSS splitsen we verschillende css bestanden op zodat het overzichtelijker wordt en de mogelijkheid om elementen te rangschikken).
