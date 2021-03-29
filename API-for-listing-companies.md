@@ -157,8 +157,8 @@ const companyData = symbols.map((symbol) => {
 
 De process.env variabelen worden in het .env bestand aangeroepen en in de fetch parameter gezet. De response wordt vervolgens omgezet in json data met de volgende code: `.then((res) => res.json())`. Fetch returned een promise en daarom kunnen we de .then method op het object aanroepen. Vervolgens wordt deze JSON data toegewezen aan companyData en deze wordt gebruikt om alle benodigde data te laten zien. We halen nu de exchange, currency, name, industry, country en weburl op vanuit de API. Symbol wordt uit een zelf gedefinieerde array gehaald, zodat we meerdere bedrijven terug krijgen vanuit de API in één keer. Deze wordt vervolgens in onze fetch request gezet onder `symbol=${symbol}`.
 
-De bedrijfs informatie wordt laten zien in een overview-card.
-![Overview page](https://imgur.com/a/6Mkq1PU)
+De bedrijfs informatie wordt laten zien in een overview-card.  
+<a href="https://ibb.co/59tHhyN"><img src="https://i.ibb.co/Jd0Jj4f/Overview.png" alt="Overview" border="0"></a>
 
 Vervolgens worden alle matches (die de gebruiker heeft geliked) geplaatst op een matches-overview pagina. Alle gelikde bedrijven worden hier geplaats. De gebruiker kan deze ook weer verwijderen uit zijn/haar matches.
 
@@ -184,7 +184,7 @@ export async function matchesOverview(req, res) {
 }
 ```
 
-![Matches overview page](https://imgur.com/a/UmcIyWY)
+<a href="https://ibb.co/cvWMWsK"><img src="https://i.ibb.co/yRzGzxm/Matches.png" alt="Matches" border="0"></a>
 
 # Bronnen
 [Node-fetch](https://www.npmjs.com/package/node-fetch)  
