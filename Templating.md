@@ -6,7 +6,7 @@ Wanneer je een variable wilt renderen kan je dat op de volgende manier doen.
 
 Voorbeeld:
 
-```
+```njk
 <h1>{{ title }}</h1>
 ```
 
@@ -15,7 +15,7 @@ Voorbeeld:
 Wanneer je stukken html wilt renderen voor elk item in een array kan je dat doen met een for loop.
 Voorbeeld:
 
-```
+```njk
 {% for item in items %}
   {{ item.title }}
 {% endfor %}
@@ -27,7 +27,7 @@ Wanneer je een stuk code wilt opdelen in een apart component en hier data aan wi
 maken van een macro. In onderstaande macro wordt de meegegeven data in het data object opgeslagen.
 Voorbeeld maken macro:
 
-```
+```njk
 {% macro macroName(data) %}
 <section>
   <h2>{{data.title}}</h2>
@@ -38,7 +38,7 @@ Voorbeeld maken macro:
 
 Voorbeeld aanspreken macro
 
-```
+```njk
 {% from "overview-card.html" import overviewCard %}
 
 {{ overviewCard({
@@ -53,7 +53,7 @@ Wanneer je conditioneel html wilt renderen kan je dat doen met if statements.
 
 Voorbeeld:
 
-```
+```njk
 {% if variable %}
   Render this when true
 {% else %}
@@ -67,7 +67,7 @@ Wanneer je blokken html wilt inladen, bijvoorbeeld een standaard footer en heade
 
 Voorbeeld:
 
-```
+```njk
 {% include 'header.html' %}
 <main>
   Content hier
