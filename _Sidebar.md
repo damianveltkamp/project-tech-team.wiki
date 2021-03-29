@@ -18,18 +18,6 @@
 
 [:package: NPM packages](https://github.com/damianveltkamp/project-tech-team/wiki/NPM-packages)
 
-# Features
-
-[:lock: Login (Damian Veltkamp)]()
-
-
-[:key: Login (Giovanni Kornet)]()
-
-[:bust_in_silhouette: Profiel aanmaken (Bo Heins)](https://github.com/damianveltkamp/project-tech-team/wiki/Profiel-aanmaken)
-
-[:link: Matchen (Daniel Kip)]()
-
-[:mag_right: zoekfunctie (Ediz Yegenoglu)](https://github.com/damianveltkamp/project-tech-team/wiki/zoekfunctie)
 
 # Topics
 
