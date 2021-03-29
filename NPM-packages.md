@@ -89,8 +89,12 @@ https://www.npmjs.com/package/nunjucks
 ### passport
 Passport is een authentication middleware die het mogelijk maakt voor gebruikers via een derde partij in te loggen.
 
+https://www.npmjs.com/package/passport
+
 ### passport-github2
 Een passport strategy om met GitHub in te loggen doormiddel van OAuth 2.0 API.
+
+https://www.npmjs.com/package/passport-github2
 
 ### redis
 Een remote dictionary server waarin je data kan opslaan en meer.
@@ -98,31 +102,89 @@ Een remote dictionary server waarin je data kan opslaan en meer.
 https://www.npmjs.com/package/redis
 
 ### socket.io
+Socket.io maakt het mogelijk om een live chat functie te maken.
+
+https://www.npmjs.com/package/socket.io
 
 
 ## devDependencies
 ### @babel/core
+Babel compiler core.
+
+https://www.npmjs.com/package/@babel/core
+
 ### autoprefixer
+Plugin voor css
+
+https://www.npmjs.com/package/autoprefixer
+
 ### babel-loader
-### broser-sync-webpack-plugin
+pakketje dat JavaScript vertaald voor babel en webpack. 
+
+https://www.npmjs.com/package/babel-loader
+
+### browser-sync-webpack-plugin
+om browser sync te gebruiken, zo herlaad de pagina automatisch bij het opslaan.
+
+https://www.npmjs.com/package/browser-sync-webpack-plugin
+
 ### clean-webpack-plugin
+een webpack plugin om de build folder te verwijderen/cleanen.
+
+https://www.npmjs.com/package/clean-webpack-plugin
+
 ### css-minimizer-webpack-plugin
+optimaliseerd css
+
+https://www.npmjs.com/package/css-minimizer-webpack-plugin
+
 ### eslint-config-airbnb-base
 ### eslint-config-prettier
 ### eslint-import-resolver-alias
 ### eslint-plugin-import
-###eslint-plugin-prettier
+### eslint-plugin-prettier
+Eslint helpt om problemen te vinden.
+
 ### file-loader
+zet een import of require() om naar een url en zet het bestand in een bibliotheek.
+
+https://www.npmjs.com/package/file-loader
+
 ### node-sass
+Zorgt dat we scss kunnen gebruiken inplaats van css
+
+https://www.npmjs.com/package/sass
+
 ### nodemon
+Nodemon zorgt dat de node app automatisch herstart als er wijzigingen zijn aangebracht in de directory.
+
+https://www.npmjs.com/package/nodemon
+
 ### npm-run-all
+Laat meerdere npm pakketjes tegelijk runnen.
+
+https://www.npmjs.com/package/npm-run-all
+
 ### postcss
 ### postcss-loader
 ### prettier
+Code clean maken.
+
 ### sass-loader
+zet en scss bestand om tot css.
+
+https://www.npmjs.com/package/sass-loader
+
 ### webpack
+bundel JavaScript bestanden voor gebruik met de browser.
+
+https://www.npmjs.com/package/webpack
+
 ### webpack-cli
+https://www.npmjs.com/package/webpack-cli
+
 ### webpack-merge
+https://www.npmjs.com/package/webpack-merge
 
 ### Bronnen
 https://www.freecodecamp.org/news/introduction-to-mongoose-for-mongodb-d2a7aa593c57/
