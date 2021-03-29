@@ -25,7 +25,7 @@
 
 [:key: Login (Giovanni Kornet)]()
 
-[:bust_in_silhouette: Profiel aanmaken (Bo Heins)]()
+[:bust_in_silhouette: Profiel aanmaken (Bo Heins)](https://github.com/damianveltkamp/project-tech-team/wiki/Profiel-aanmaken)
 
 [:link: Matchen (Daniel Kip)]()
 
