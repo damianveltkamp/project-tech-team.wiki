@@ -1,8 +1,9 @@
 ## Inhoud
-* [Geen scheldwoorden](https://github.com/damianveltkamp/project-tech-team/wiki/rate-limiter#Geen-scheldwoorden)
-* [NPM package](https://github.com/damianveltkamp/project-tech-team/wiki/rate-limiter#NPM-package)
-* [Toepassing](https://github.com/damianveltkamp/project-tech-team/wiki/rate-limiter#Toepassing)
-* [Bronnen](https://github.com/damianveltkamp/project-tech-team/wiki/rate-limiter#Bronnen)
+* [Geen scheldwoorden](https://github.com/damianveltkamp/project-tech-team/wiki/Bad-words#Geen-scheldwoorden)
+* [NPM package](https://github.com/damianveltkamp/project-tech-team/wiki/Bad-words#NPM-package)
+* [Installatie](https://github.com/damianveltkamp/project-tech-team/wiki/Bad-words#Installatie)
+* [Toepassing](https://github.com/damianveltkamp/project-tech-team/wiki/Bad-words#Toepassing)
+* [Bronnen](https://github.com/damianveltkamp/project-tech-team/wiki/Bad-words#Bronnen)
 
 ***
 
@@ -11,6 +12,11 @@ Omdat onze applicatie zakelijk is, willen we dan ook alleen serieuze gebruikers.
 
 ### NPM Package
 Uiteindelijk heb ik gekozen voor het NPM pakket 'bad-words'. Dit is naar mijn mening het enige pakketje dat een duidelijke documentatie had en gebruikt kon worden voor onze applicatie. De meeste npm pakketjes die ik tegen kwam waren bedoelt voor discord of was bedoelt voor een andere taal en niet beschikbaar in het engels. Dit maakte het me heel moeilijk om een goed NPM pakketje te vinden. Met 'bad-words' kan je de scheldwoorden vervangen door ***.
+
+### Installatie
+```
+npm install bad-words --save
+```
 
 ### Toepassing
 In het formulier op de onboarding pagina hebben we een input veld staan voor de naam. Deze kunnen we later aanroepen in de account.controller.js door de ```name="name"``` die we meegeven.
