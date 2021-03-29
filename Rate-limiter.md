@@ -52,8 +52,11 @@ Als de gebruiker over het limiet heen is en het formulier niet meer kan versture
 
 
 ### Bronnen
-https://nordicapis.com/everything-you-need-to-know-about-api-rate-limiting/
-https://en.wikipedia.org/wiki/Denial-of-service_attack#:~:text=In%20computing%2C%20a%20denial%2Dof,host%20connected%20to%20the%20Internet
+Friedly, N. (2021, 2). express rate limit. Opgehaald van pmjs: https://www.npmjs.com/package/express-rate-limit
 
-https://www.npmjs.com/package/bottleneck
-https://www.npmjs.com/package/express-rate-limit
+Hurliman, J. (2020). limiter. Opgehaald van npmjs: https://www.npmjs.com/package/limiter
+
+Simpson, J. (2019, 4 18). Everything You Need To Know About API Rate Limiting . Opgehaald van nordicapis: https://nordicapis.com/everything-you-need-to-know-about-api-rate-limiting/
+
+Wikipedia. (2021, 3 28). Denial-of-service attack . Opgehaald van Wikipedia: https://en.wikipedia.org/wiki/Denial-of-service_attack#:~:text=In%20computing%2C%20a%20denial%2Dof,host%20connected%20to%20the%20Internet
+
