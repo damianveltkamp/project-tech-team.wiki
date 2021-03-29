@@ -120,6 +120,45 @@ Onderstaande is de volledige config file, de volgende punten zitten hier in verw
 - Prettier implementation
 - Es6 linting voor node en frontend
 
+```json
+{
+  "env": {
+    "browser": true,
+    "es2021": true,
+    "node": true
+  },
+  "extends": ["airbnb-base", "prettier"],
+  "parserOptions": {
+    "ecmaVersion": 12,
+    "sourceType": "module"
+  },
+  "settings": {
+    "import/resolver": {
+      "alias": {
+        "map": [
+          ["@root", "."],
+          ["@controllers", "./controllers"],
+          ["@helpers", "./helpers"],
+          ["@components", "./source/components"],
+          ["@javascript", "./source/javascript"],
+          ["@sass", "./source/sass"]
+        ],
+        "extensions": [".ts", ".js", ".jsx", ".json"]
+      }
+    }
+  },
+  "rules": {
+    "new-cap": 0,
+    "prettier/prettier": "error"
+  },
+  "plugins": ["prettier"]
+}
+```
+
+#### Linter in actie
+
+![linting-errors](https://user-images.githubusercontent.com/19706066/112840696-f2a48480-909f-11eb-9b80-2156e3848ef4.png)
+
 ### Bronnen
 
 [P. (z.d.). prettier/eslint-plugin-prettier. GitHub. https://github.com/prettier/eslint-plugin-prettier](https://github.com/prettier/eslint-plugin-prettier)
