@@ -1,7 +1,12 @@
-# Inhoud
-* [Topic](https://github.com/damianveltkamp/project-tech-team/wiki/API-for-listing-companies#HOOFDSTUK)
-* [Onderzoek](https://github.com/damianveltkamp/project-tech-team/wiki/API-for-listing-companies#HOOFDSTUK)
-* [Bronnen](https://github.com/damianveltkamp/project-tech-team/wiki/API-for-listing-companies#Bronnen)
+# Inhoudsopgave
+- [Topic: API implementatie om bedrijf informatie te laten zien](#topic-api-implementatie-om-bedrijf-informatie-te-laten-zien)
+- [Onderzoek naar verschillende API's](#onderzoek-naar-verschillende-apis)
+    - [Finnhub API](#finnhub-api)
+    - [Alpha Vantage API](#alpha-vantage-api)
+    - [Marketstack API](#marketstack-api)
+    - [Conclusie](#conclusie)
+- [Implementatie](#implementatie)
+- [Bronnen](#bronnen)
 
 ***
 
