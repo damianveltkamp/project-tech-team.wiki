@@ -23,7 +23,7 @@
 
 # Topics
 
-[:muscle: Alles (Damian Veltkamp)](https://github.com/damianveltkamp/project-tech-team/wiki/Alles)
+[:muscle: Linters (Damian Veltkamp)](https://github.com/damianveltkamp/project-tech-team/wiki/Linters)
 
 [:clipboard: API for listing companies (Giovanni Kornet)](https://github.com/damianveltkamp/project-tech-team/wiki/API-for-listing-companies)
 
