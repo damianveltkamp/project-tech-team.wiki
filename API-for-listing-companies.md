@@ -135,7 +135,7 @@ De [Marketstack API](https://marketstack.com/) is free to use API die real-time 
 De API heeft een limiet van 5 API calls/seconde, dus je bent snel over de limiet heen. De real-time data is alleen beschikbaar als betaalde optie. De refresh time van de data is om de 15 minuten op een gratis plan.
 
 ### Conclusie
-Uiteindelijk hebben we ervoor gekozen om de FinnHub API te gebruiken binnen onze applicatie. Het bemachtigen van een API key was super snel en de limiet van de API is hoog genoeg voor het school project. De data die we terug krijgen is eigenlijk genoeg voor wat binnen de use-case past. Geen onzin data. In vergelijking tot de andere twee apps is de data wel minder volledig, maar de andere voordelen wegen dit af. 
+Uiteindelijk hebben we ervoor gekozen om de FinnHub API te gebruiken binnen onze applicatie. Het bemachtigen van een API key was super snel en de limiet van de API is hoog genoeg voor het project. De data die we terug krijgen is eigenlijk genoeg voor wat binnen de use-case past. Geen onzin data. In vergelijking tot de andere twee API's is de data wel minder volledig, maar de andere voordelen wegen dit af. 
 
 # Implementatie
 Voor het aanroepen van een API is de JavaScript `fetch` method het meest handig om te gebruiken. Om de fetch method aan te roepen in de server-side moet de package `node-fetch` geïnstalleerd worden (`npm i node-fetch`). De fetch methode is op de volgende manier toegepast binnen onze applicatie:
