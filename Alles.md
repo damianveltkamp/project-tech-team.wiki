@@ -111,4 +111,17 @@ Deze plugin kan je als volgt instellen in je config file:
 }
 ```
 
+#### Volledige config file
+
+Onderstaande is de volledige config file, de volgende punten zitten hier in verwerkt:
+
+- Airbnb eslint config
+- Path aliases resolving
+- Prettier implementation
+- Es6 linting voor node en frontend
+
 ### Bronnen
+
+[P. (z.d.). prettier/eslint-plugin-prettier. GitHub. https://github.com/prettier/eslint-plugin-prettier](https://github.com/prettier/eslint-plugin-prettier)
+
+[npm: eslint-config-airbnb. (z.d.). Npm. https://www.npmjs.com/package/eslint-config-airbnb](https://www.npmjs.com/package/eslint-config-airbnb)
