@@ -184,6 +184,6 @@ export async function matchesOverview(req, res) {
 
 # Bronnen
 [Node-fetch](https://www.npmjs.com/package/node-fetch)  
-[Finnhub API](https://finnhub.io/)
-[Alpha Vantage API](https://www.alphavantage.co/)
-[Marketstack API](https://marketstack.com/)
+[Finnhub API](https://finnhub.io/)  
+[Alpha Vantage API](https://www.alphavantage.co/)  
+[Marketstack API](https://marketstack.com/)  
