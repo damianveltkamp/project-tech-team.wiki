@@ -4,6 +4,12 @@
 
 ***
 
-### HOOFDSTUK
+### Socket.io
+
+### Voordelen
+
+### Gebruik
+
+### Toepassing
 
 ### Bronnen
