@@ -26,7 +26,7 @@ Passport-GitHub2 maakt gebruik van OAuth 2.0 API om ervoor te zorgen dat een geb
 
 **Installation** 
 ````js
-$ npm instal passport-github2
+$ npm install passport-github2
 ````
 **Usage**
 ````js
