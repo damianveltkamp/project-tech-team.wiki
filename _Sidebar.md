@@ -6,8 +6,6 @@
 
 [:computer: Coderings richtlijnen](https://github.com/damianveltkamp/project-tech-team/wiki/Coderings-richtlijnen)
 
-[:necktie: Job Stories](https://github.com/damianveltkamp/project-tech-team/wiki/Job-stories)
-
 # Design
 [:art: Design](https://github.com/damianveltkamp/project-tech-team/wiki/Design)
 
