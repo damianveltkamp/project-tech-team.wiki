@@ -1,16 +1,15 @@
 # Inhoud
-* [Topic beschrijving](https://github.com/damianveltkamp/project-tech-team/wiki/Socket/_edit#topic-create-a-realtime-support-chat-using-socketio)
-* [Socket.IO](https://github.com/damianveltkamp/project-tech-team/wiki/Socket/_edit#socketio)
-   * [Wat is Socket.IO?](https://github.com/damianveltkamp/project-tech-team/wiki/Socket/_edit#wat-is-socketio)
-   * [Hoe werkt Socket.IO?](https://github.com/damianveltkamp/project-tech-team/wiki/Socket/_edit#hoe-werkt-socketio)
-* [Toepassing in het project](https://github.com/damianveltkamp/project-tech-team/wiki/Socket/_edit#toepassing)   
-   * [Aanvragen van support](https://github.com/damianveltkamp/project-tech-team/wiki/Socket/_edit#aanvragen-van-support)
-   * [Admin chat overzicht](https://github.com/damianveltkamp/project-tech-team/wiki/Socket/_edit#admin-chat-overzicht)
-   * [Verzenden van een bericht](https://github.com/damianveltkamp/project-tech-team/wiki/Socket/_edit#het-verzenden-van-een-bericht)
-   * [Ophalen van verzonden berichten (andere gebruiker)](https://github.com/damianveltkamp/project-tech-team/wiki/Socket/_edit#het-ophalen-van-verzonden-berichten)
-* [Bronnen](https://github.com/damianveltkamp/project-tech-team/wiki/socket#Bronnen)
+* [Topic beschrijving](https://github.com/damianveltkamp/project-tech-team/wiki/Socket#topic-create-a-realtime-support-chat-using-socketio)
+* [Socket.IO](https://github.com/damianveltkamp/project-tech-team/wiki/Socket#socketio)
+   * [Wat is Socket.IO?](https://github.com/damianveltkamp/project-tech-team/wiki/Socket#wat-is-socketio)
+   * [Hoe werkt Socket.IO?](https://github.com/damianveltkamp/project-tech-team/wiki/Socket#hoe-werkt-socketio)
+* [Toepassing in het project](https://github.com/damianveltkamp/project-tech-team/wiki/Socket#toepassing)   
+   * [Aanvragen van support](https://github.com/damianveltkamp/project-tech-team/wiki/Socket#aanvragen-van-support)
+   * [Admin chat overzicht](https://github.com/damianveltkamp/project-tech-team/wiki/Socket#admin-chat-overzicht)
+   * [Verzenden van een bericht](https://github.com/damianveltkamp/project-tech-team/wiki/Socket#het-verzenden-van-een-bericht)
+   * [Ophalen van verzonden berichten (andere gebruiker)](https://github.com/damianveltkamp/project-tech-team/wiki/Socket#het-ophalen-van-verzonden-berichten)
+* [Bronnen](https://github.com/damianveltkamp/project-tech-team/wiki/Socket#bronnen)
 
-***
 ## Topic: Create a realtime support chat using Socket.IO
 
 Het idee van het topic is met gebruik van Socket.IO, een chat functie te maken voor op de website van ons project MA Stock. Een gebruiker zou deze (support) chat kunnen gebruiken om bijvoorbeeld vragen te stellen, of advies te kunnen vragen. Vervolgens kan een admin dan deze chats lezen en antwoorden geven op de betreffende vragen.
