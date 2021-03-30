@@ -1,6 +1,8 @@
 # Inhoud
-* [Topic uitleg](https://github.com/damianveltkamp/project-tech-team/wiki/Socket/_edit#topic-create-a-realtime-support-chat-using-socketio)
+* [Topic beschrijving](https://github.com/damianveltkamp/project-tech-team/wiki/Socket/_edit#topic-create-a-realtime-support-chat-using-socketio)
 * [Socket.IO](https://github.com/damianveltkamp/project-tech-team/wiki/Socket/_edit#socketio)
+   * [Wat is Socket.IO?](https://github.com/damianveltkamp/project-tech-team/wiki/Socket/_edit#wat-is-socketio)
+   * [Hoe werkt Socket.IO?](https://github.com/damianveltkamp/project-tech-team/wiki/Socket/_edit#hoe-werkt-socketio)
 * [Toepassing in het project](https://github.com/damianveltkamp/project-tech-team/wiki/Socket/_edit#toepassing)   
    * [Aanvragen van support](https://github.com/damianveltkamp/project-tech-team/wiki/Socket/_edit#aanvragen-van-support)
    * [Admin chat overzicht](https://github.com/damianveltkamp/project-tech-team/wiki/Socket/_edit#admin-chat-overzicht)
@@ -14,14 +16,33 @@
 Het idee van het topic is met gebruik van Socket.IO, een chat functie te maken voor op de website van ons project MA Stock. Een gebruiker zou deze (support) chat kunnen gebruiken om bijvoorbeeld vragen te stellen, of advies te kunnen vragen. Vervolgens kan een admin dan deze chats lezen en antwoorden geven op de betreffende vragen.
 
 
-## Socket.io
+## Socket.IO
 
-Socket.IO is een npm library die real-time, bidirectional en event-based communcatie tussen de server en de client, mogelijk maakt. 
+### Wat is Socket.IO?
+
+Socket.IO is een npm library die real-time, bidirectional en event-based communcatie tussen de server en de client, mogelijk maakt. Daarom is Socket.IO een erg populaire manier om met chats te werken, of elke andere toepassing waarbij real-time communicatie van belang is (deze verbinding wordt ook wel een `full-duplex` connectie genoemd)   
+
 ![Socket.io](https://socket.io/images/bidirectional-communication.png)
-...
-...
-...
 
+### Hoe werkt Socket.IO?
+
+Socket.IO maakt gebruik van een server, en wacht tot een gebruiker (client) verbinding maakt.
+```js
+server.on('connection');
+```
+Wanneer de verbinding is gemaakt kan `socket` als callback gebruikt worden om naar "events" te luisteren zoals bijvoorbeeld het versturen van een bericht. Dit bericht kan vervolgens naar de client gestuurd worden. Buiten het sturen van berichten kun je nog veel meer, bijvoorbeeld een `room joinen`, of berichten `broadcasten` in een room, en ga zo maar door...
+```js
+server.on('connection', (socket) => {
+
+   socket.on('message', (message) => {
+     socket.send(message);
+   });
+
+   socket.on('joinRoom', (socket) => {
+     socket.join(room);
+   });
+});
+```
 
 ## Toepassing  
 
@@ -166,3 +187,16 @@ export function getChatMessages() {
 ```
 
 ## Bronnen
+
+**Websites**
+
+* Socket.IO. (z.d.). Geraadpleegd van https://socket.io
+* Npm: socket.io. (2021, 10 maart). Geraadpleegd van https://www.npmjs.com/package/socket.io
+* Everything You Need To Know About Socket.IO. (z.d.). Geraadpleegd van https://ably.com/topic/socketio
+
+**Videomateriaal**
+
+* Ben Awad. (2019, 29 mei). Real Time Data Sending with SocketIO. Geraadpleegd van [https://www.youtube.com/watch?v=9HFwJ9hrmlsFireship](https://www.youtube.com/watch?v=9HFwJ9hrmls).
+* Fireship. (2020, 10 december). WebSockets in 100 Seconds & Beyond with Socket.io. Geraadpleegd van  https://www.youtube.com/watch?v=1BfCnjr_Vjg
+* The Net Ninja. (2017, 1 juni). WebSockets (using Socket.io) Tutorial #1 - What Are WebSockets? Geraadpleegd van https://www.youtube.com/watch?v=vQjiN8Qgs3c
+* Coding With Chaim. (2020, 22 oktober). Socket IO Rooms Tutorial (Backend part 1). Geraadpleegd van https://www.youtube.com/watch?v=NwHq1-FkQpU
